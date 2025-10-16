@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - RabazarShop</title>
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+  <header class="RabazarShop">
+    <div class="header-top">
+      <a href=../views/index.html class="logo">
+        <img src="../images/logo.jpg" alt="RabazarShop" />
+        <span class="brand-name">RABAZAR ADMIN</span>
+      </a>
+      <div class="user-options">
+        <a href="../views/login.html">Déconnexion</a>
+      </div>
+    </div>
+    <nav class="header-menu">
+      <a href="../views/admin.html">Tableau de bord</a>
+      <a href="#products">Produits</a>
+      <a href="#orders">Commandes</a>
+      <a href="#users">Utilisateurs</a>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <section id="dashboard">
+      <h2>Tableau de suivis</h2>
+      <div class="stats">
+        <div class="stat-card">
+          <h3>Produits</h3>
+          <p id="product-count">0</p>
+        </div>
+        <div class="stat-card">
+          <h3>Commandes</h3>
+          <p id="order-count">0</p>
+        </div>
+        <div class="stat-card">
+          <h3>Utilisateurs</h3>
+          <p id="user-count">0</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="products">
+      <h2>Gestion des produits</h2>
+
+      <!-- ✅ Bouton Ajouter placé correctement -->
+      <a href="../views/ajouter.html" class="add-button"><button><em><strong>+ Ajouter un produit</strong></em></button></a>
+
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>Photo</th>
+            <th>Nom</th>
+            <th>Prix</th>
+            <th>Stock</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="product-table-body">
+          <!-- Les produits seront injectés ici -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 RabazarShop Admin. Tous droits réservés.</p>
+  </footer>
+
+  <script src="../js/admin.js"></script>
+</body>
+</html>

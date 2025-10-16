@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>RabazarShop - Connexion</title>
+  <link rel="stylesheet" href="../css/login.css">
+</head>
+<body>
+  <div class="container">
+    <div class="left-section">
+      <img src="../images/logo.jpg" alt="Illustration B2B">
+    </div>
+    <div class="right-section">
+        <h2><strong><em>Connectez-vous ou créez un compte</em></strong></h2>
+      <div class="social-buttons">
+        <button onclick="loginWith('Google')">Continuer avec Google</button>
+        <button onclick="loginWith('Facebook')">Continuer avec Facebook</button>
+        <button onclick="loginWith('LinkedIn')">Continuer avec LinkedIn</button>
+      </div>
+
+      <div class="separator">_______________________________OU______________________________</div>
+
+      <form id="email-form">
+        <input type="email" id="email" placeholder="Saisissez votre e-mail" required>
+        <button type="submit">Continuer</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="../js/login.js"></script>
+</body>
+</html>
